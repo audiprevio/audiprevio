@@ -2,7 +2,7 @@
 
 Full-stack engineer and product designer. I design and build web products end to end: the structure, the interface, the code, the launch and the handover.
 
-I'm the full-stack engineer and UX designer at [Bumiterra](https://bumi-terra.com), and through AudiWorks I work with teams in Asia, Europe and the US.
+I'm the full-stack engineer and UX designer at [Bumiterra](https://bumi-terra.com), and I have experienced working with teams in Asia, Europe and the US.
 
 ## Work
 
