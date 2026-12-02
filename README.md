@@ -1,22 +1,24 @@
 # Audi Previo
 
-Product designer and full-stack engineer in Bandung, Indonesia. I design and build web products end to end, from the flow and the interface to the code and the data behind it, and I stay until they hold up with real users.
+Full-stack engineer and product designer. I design and build web products end to end: the structure, the interface, the code, the launch and the handover.
 
-Currently full-stack engineer and UX designer at [Bumiterra](https://bumi-terra.com), building forest-restoration maps and registry tools. On the side, [AudiWorks](https://audiworks.dev): a small practice for international clients.
+I'm the full-stack engineer and UX designer at [Bumiterra](https://bumi-terra.com), and through AudiWorks I work with teams in Asia, Europe and the US.
 
-### Selected work
+## Work
 
-- **[Firewatch](https://firewatch.bumi-terra.com)**: a public fire tracker, designed and shipped the same day a fire was reported near a restoration site. Admin and public maps run on one data source. Fires are marked inactive, never deleted.
-- **Plastic Fischer**: Shopify checkout, subscriptions and automated certificates for a river-cleanup company. Caught a bug before launch that would have mailed one customer 250 certificates. 200+ certificates delivered, one defect in four months.
-- **[Futures Imagined](https://futuresimagined.com)**: reworked a curator's site with Codex on a fork, read every line, and handed back a README her own coding agent could run.
-- **[UnderChat](https://github.com/audiprevio/underchat-public-v02)**: a solo-built Undertale fan app with ten character personas on one chat engine. 10,244 messages and 5.6M tokens, Jan–Aug 2024.
+- **[Bumiterra](https://audiworks.dev/cases/bumiterra)**: the website, a public registry of sponsor reports and a restoration map for a rainforest restoration company, built as one Next.js site. The map runs on Leaflet and GeoJSON, and every view is shareable by URL.
+- **[Plastic Fischer](https://audiworks.dev/cases/plastic-fischer)**: Framer marketing site, custom Shopify shop and certificate automation for a river-cleanup company, in English and German.
+- **[ASEAN Business Advisory Council](https://audiworks.dev/cases/asean-bac)**: website rebuild and the migration of 107 news articles into one CMS.
+- **[Undernet Chat](https://audiworks.dev/cases/underchat)**: a persona AI chat app with ten characters, one server route and no database. 10,244 user messages in its first two months.
 
-### Stack
+## Lab
 
-Next.js · React · TypeScript · Tailwind · Framer · Shopify/Liquid · Leaflet · GeoJSON · Node · MongoDB · OpenAI API · Vercel AI SDK
+- **[Canto](https://canto.audiworks.dev)**: shows which imaging satellites passed over a place and when, from public orbit data.
+- **[Black Knight](https://black-knight.audiworks.dev)**: a Mars spatial-ops workspace where zones and markers on the map are also records and tasks.
+- **[Project Samantha](https://samantha.audiworks.dev)**: a map and globe of the Moon steered by hand gestures through the webcam.
 
-### How I work
+## Stack
 
-Calm interfaces, sturdy systems. I write down a platform's limits instead of hacking around them, and I hand every project over with documentation the next person, or their agent, can actually use.
+TypeScript · React · Next.js · Node · Express · Python · MongoDB · MySQL · Leaflet · GeoJSON · Shopify (Liquid) · Framer · Claude API · Vercel AI SDK
 
 [audiworks.dev](https://audiworks.dev) · [LinkedIn](https://www.linkedin.com/in/audi-previo)
